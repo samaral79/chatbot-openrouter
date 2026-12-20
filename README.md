@@ -50,3 +50,7 @@ Optional: `ripgrep`, which the text-search tool uses, and `ffmpeg`, which makes 
 | `chatbot/chat_gui.py` | Qt window and chat section |
 | `chatbot/imagens.py`, `imagens_gui.py` | Image generation |
 | `chatbot/videos.py`, `videos_gui.py` | Video generation |
+
+## License
+
+MIT
